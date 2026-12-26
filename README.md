@@ -15,7 +15,7 @@ I love my city but poverty and homelessness. A tiny project from my [community](
 
 > #### Favorite Quote
 >
-> They have money for war _"free tuition"_ but can't feed the poor _"worker benefits"_. **/Tupac Shakur/**
+> Money for war _"free tuition"_ but none for poor _"worker benefits"_. **/Tupac Shakur/**
 
 <p align=center>
 ~ Recognize the <em>privilege</em> to debate injustice but <br> material <em>complicity</em> is an inadequate anesthesia ~
